@@ -6,9 +6,9 @@
     "release": "semantic-release"
   },
   "devDependencies": {
-    "@semantic-release/exec": "^7.1.0",
+    "@semantic-release/exec": "^8.0.0",
     "@semantic-release/npm": "file:stubs/semantic-release-npm",
-    "semantic-release": "^26.0.1"
+    "semantic-release": "^26.0.2"
   },
   "overrides": {
     "@semantic-release/npm": "$@semantic-release/npm"
